@@ -2,6 +2,11 @@ Skins are a presentation layer for the basic pathway model. We will have a colle
 
 ### Sample Skin
 
+| Header | Header | Right  |
+| ------ | ------ | -----: |
+|  Cell  |  Cell  |   $10  |
+|  Cell  |  Cell  |   $20  |
+
 ***
 semanticElement | skinElement
 ***
