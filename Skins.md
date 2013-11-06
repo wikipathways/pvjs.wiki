@@ -1,4 +1,43 @@
-Skins are a presentation layer for the basic pathway model. We will have a collection of skins and each pathway will have a collection of semantic elements. It will be possible to create mappings between the semantic elements and the skin definitions, e.g. the semantic element "geneProduct" could be mapped to the skin definition "ucsfGeneProductDefinition." A set containing a mapping for every semantic element will be a skin.
+Skins are a presentation layer for the basic pathway model. We will have a collection of skins and each pathway will have a collection of semantic elements. It will be possible to create mappings between the semantic elements and the skin elements, e.g. the semantic element "geneProduct" could be mapped to the skin element "doeLabGeneProductDefinition." A set containing a mapping between semantic element and skin element for every semantic element will be a skin.
+
+### Sample Skin
+semanticElement | skinElement
+geneProduct | alexGeneProduct
+metabolite | prettyMetabolite
+pathway | doePathway
+protein | wikipathwaysProtein
+rNA | myRNAShape
+unknown | myQuestionMark
+cell | myCell
+nucleus | doe1
+endoplasmicReticulum | doe2
+golgiApparatus | doe3
+mitochondria | doe4
+sarcoplasmicReticulum | doe5
+organelle | doe6
+vesicle | doe7
+extracellularRegion | doe8
+line | doe9
+arrow | doe10
+dashedLine | doe11
+dashedArrow | doe12
+tBar | doe13
+mIMNecessaryStimulation | doe14
+mIMBinding | doe15
+mIMConversion | doe16
+mIMStimulation | doe17
+mIMModification | doe18
+mIMCatalysis | doe19
+mIMInhibition | doe20
+mIMCleavage | doe21
+mIMCovalentBond | doe22
+mIMBranchingLeft | doe23
+mIMBranchingRight | doe24
+mIMTranscriptionTranslation | doe25
+mIMGap | doe26
+mIMDegradation | doe27
+groupPathway | doe28
+groupComplex | doe29
 
 ## Configurable Properties
 * groups
