@@ -4,7 +4,7 @@ Skins are a presentation layer for the basic pathway model. We will have a colle
 
 ***
 semanticElement | skinElement
------------------------------
+***
 geneProduct | alexGeneProduct
 metabolite | prettyMetabolite
 pathway | doePathway
