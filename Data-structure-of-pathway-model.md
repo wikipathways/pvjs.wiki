@@ -1,59 +1,58 @@
-* Elements
-  * Semantic
-    * Nodes
-      * GeneProduct
-      * Metabolite
-      * Pathway
-      * Protein
-      * RNA
-      * Unknown
-      * Cell
-      * Nucleus
-      * Endoplasmic Reticulum
-      * Golgi Apparatus
-      * Mitochondria
-      * Sarcoplasmic Reticulum
-      * Organelle
-      * Vesicle
-      * Extracellular region
-    * Edges
-      * Line
-      * Arrow
-      * Dashed Line
-      * Dashed Arrow
-      * Tbar
-      * MIM Necessary Stimulation
-      * MIM Binding
-      * MIM Conversion
-      * MIM Stimulation
-      * MIM Modification
-      * MIM Catalysis
-      * MIM Inhibition
-      * MIM Cleavage
-      * MIM Covalent Bond
-      * MIM Branching Left
-      * MIM Branching Right
-      * MIM Transcription-translation
-      * MIM Gap
-  * Graphical
-    * Nodes
-      * Label
-      * Arc
-      * Rectangle
-      * Oval
-      * RoundedRectangle
-      * Triangle
-      * Pentagon
-      * Hexagon
-      * Brace
-      * MIM Degradation
-      * 
-    * Edges
-      * Line
-* Groups
-  * Graphical
-    * Group
-    * None
-  * Semantic
-    * Pathway
-    * Complex
+* elements
+  * semantic
+    * nodes
+      * geneProduct
+      * metabolite
+      * pathway
+      * protein
+      * rNA
+      * unknown
+      * cell
+      * nucleus
+      * endoplasmicReticulum
+      * golgiApparatus
+      * mitochondria
+      * sarcoplasmicReticulum
+      * organelle
+      * vesicle
+      * extracellularRegion
+    * edges (interactions)
+      * line
+      * arrow
+      * dashedLine
+      * dashedArrow
+      * tBar
+      * mIMNecessaryStimulation
+      * mIMBinding
+      * mIMConversion
+      * mIMStimulation
+      * mIMModification
+      * mIMCatalysis
+      * mIMInhibition
+      * mIMCleavage
+      * mIMCovalentBond
+      * mIMBranchingLeft
+      * mIMBranchingRight
+      * mIMTranscriptionTranslation
+      * mIMGap
+  * graphical
+    * nodes
+      * label
+      * arc
+      * rectangle
+      * ellipse (Oval in GPML)
+      * roundedRectangle
+      * triangle
+      * pentagon
+      * hexagon
+      * brace
+      * mIMDegradation
+    * edges (graphicalLines)
+      * graphicalLines
+* groups
+  * graphical
+    * group
+    * none
+  * semantic
+    * pathway
+    * complex
