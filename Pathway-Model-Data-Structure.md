@@ -1,3 +1,5 @@
+Every pathway will have a collection of elements that make up its model. This collection will be arranged in the data structure below. The elements can be described as semantic or graphical. Semantic elements are those elements that will be skinned, ie. will be overlayed with a presentation layer when rendered, regardless of the shape type specified in GPML. Graphical elements will be rendered exactly as specified in GPML and as rendered in PathVisio (Java).
+
 * elements
   * semantic
     * nodes
