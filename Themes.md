@@ -1,10 +1,10 @@
-Skins are a presentation layer for the basic pathway model. We will have a collection of skins and each pathway will have a collection of semantic elements. It will be possible to create mappings between the semantic elements and the skin elements, e.g. the semantic element "geneProduct" could be mapped to the skin element "doeLabGeneProductDefinition." A set containing a mapping between semantic element and skin element for every semantic element will be a skin.
+Themes give you control over the presentation layer for pathway models. We will have skins (a shape and a set of style definitions), and each pathway will have a collection of semantic elements. It will be possible to create mappings between the semantic elements and the skins, e.g. the semantic element "geneProduct" could be mapped to the skin "doeLabGeneProductDef." A set containing a mapping between semantic element and skin element for every semantic element will be a theme.
 
-### Sample Skin
+### Sample Theme
 
-| semanticElement                   | skinElement           |
+| Semantic Element                  | Skin                  |
 | --------------------------------- | --------------------- |
-| geneProduct                       | alexGeneProduct       |
+| geneProduct                       | doeLabGeneProductDef  |
 | metabolite                        | prettyMetabolite      |
 | pathway                           | doePathway            |
 | protein                           | wikipathwaysProtein   |
