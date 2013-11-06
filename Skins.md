@@ -7,45 +7,44 @@ Skins are a presentation layer for the basic pathway model. We will have a colle
 |  Cell  |  Cell  |   $10  |
 |  Cell  |  Cell  |   $20  |
 
-***
-semanticElement | skinElement
-***
-geneProduct | alexGeneProduct
-metabolite | prettyMetabolite
-pathway | doePathway
-protein | wikipathwaysProtein
-rNA | myRNAShape
-unknown | myQuestionMark
-cell | myCell
-nucleus | doe1
-endoplasmicReticulum | doe2
-golgiApparatus | doe3
-mitochondria | doe4
-sarcoplasmicReticulum | doe5
-organelle | doe6
-vesicle | doe7
-extracellularRegion | doe8
-line | doe9
-arrow | doe10
-dashedLine | doe11
-dashedArrow | doe12
-tBar | doe13
-mIMNecessaryStimulation | doe14
-mIMBinding | doe15
-mIMConversion | doe16
-mIMStimulation | doe17
-mIMModification | doe18
-mIMCatalysis | doe19
-mIMInhibition | doe20
-mIMCleavage | doe21
-mIMCovalentBond | doe22
-mIMBranchingLeft | doe23
-mIMBranchingRight | doe24
-mIMTranscriptionTranslation | doe25
-mIMGap | doe26
-mIMDegradation | doe27
-groupPathway | doe28
-groupComplex | doe29
+| semanticElement                   | skinElement           |
+| --------------------------------- | --------------------- |
+|     geneProduct                   | alexGeneProduct       |
+| metabolite                        | prettyMetabolite      |
+| pathway                           | doePathway            |
+| protein                           | wikipathwaysProtein   |
+| rNA                               | myRNAShape            |
+| unknown                           | myQuestionMark        |
+| cell                              | myCell                |
+| nucleus                           | doe1                  |
+| endoplasmicReticulum              | doe2                  |
+| golgiApparatus | doe3
+| mitochondria | doe4
+| sarcoplasmicReticulum | doe5
+| organelle | doe6
+| vesicle | doe7
+| extracellularRegion | doe8
+| line | doe9
+| arrow | doe10
+| dashedLine | doe11
+| dashedArrow | doe12
+| tBar | doe13
+| mIMNecessaryStimulation | doe14
+| mIMBinding | doe15
+| mIMConversion | doe16
+| mIMStimulation | doe17
+| mIMModification | doe18
+| mIMCatalysis | doe19
+| mIMInhibition | doe20
+| mIMCleavage | doe21
+| mIMCovalentBond | doe22
+| mIMBranchingLeft | doe23
+| mIMBranchingRight | doe24
+| mIMTranscriptionTranslation | doe25
+| mIMGap | doe26
+| mIMDegradation | doe27
+| groupPathway | doe28
+| groupComplex | doe29
 
 ## Configurable Properties
 * groups
