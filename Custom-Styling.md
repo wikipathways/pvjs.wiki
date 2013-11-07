@@ -1,12 +1,13 @@
-Custom styling (along with custom shapes) give users control over the presentation layer for pathway models.
+Custom styling (along with custom shapes) gives users control over the presentation layer for pathway models.
 
-### Sample custom styling
-
-* Stroke width: 200%
-* Font-face: Helvetica
-* Font-size: 125%
-* Marker-size: 150%
-* Background-color: light-gray
-* Invert-colors: true
+### Configurable options
+| Option          | Values                        |
+| --------------- | ----------------------------- |
+| Stroke width    | % of pre-set, e.g., 200%      |
+| Font-face       | name of font, e.g., Helvetica |
+| Font-size       | % of pre-set, e.g., 200%      |
+| Marker-size     | % of pre-set, e.g., 200%      |
+| Background-color| color name (e.g., light-gray) or RBG value (e.g. #ffffff) |
+| Invert-colors   | true or false                 |
 
 Any numerical values are set as a percentage of the pre-set value.
