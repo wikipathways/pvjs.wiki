@@ -46,14 +46,15 @@ Groups are containers for nodes, edges and anchors. A node is an element that ha
       * Vesicle
       * Extracellular region
 * Edges
-  * Graphical
-      * Graphical lines
-  * Semantic (semantic edges are called "Interactions" in GPML)
+  * Graphical (called "Graphical lines" in GPML)
       * Line
       * Arrow
       * Dashed line
       * Dashed arrow
-      * T-bar
+  * Semantic (called "Interactions" in GPML)
+      * Stimulation (not yet defined in PathVisio [Java])
+      * Catalysis (not yet defined in PathVisio [Java])
+      * Inhibition (called "tbar" in PathVisio [Java])
       * MIM necessary stimulation
       * MIM binding
       * MIM conversion
