@@ -48,7 +48,7 @@ Groups are containers for nodes, edges and anchors. A node is an element that ha
 * Edges
   * Graphical
       * Graphical lines
-  * Semantic (is it possible to have a semantic edge that is not a GPML Interaction?)
+  * Semantic (semantic edges are called "Interactions" in GPML)
       * Line
       * Arrow
       * Dashed line
