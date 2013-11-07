@@ -49,12 +49,11 @@ Groups are containers for nodes, edges and anchors. A node is an element that ha
   * Graphical (called "Graphical lines" in GPML)
       * Line
       * Arrow
-      * Dashed line
-      * Dashed arrow
   * Semantic (called "Interactions" in GPML)
-      * Stimulation (not yet defined in PathVisio [Java])
-      * Catalysis (not yet defined in PathVisio [Java])
-      * Inhibition (called "tbar" in PathVisio [Java])
+      * Activity (called "arrow" in PathVisio [Java])
+      * Indirect Activity (called "dashedarrow" in PathVisio [Java])
+      * Inhibitory Activity (called "tbar" in PathVisio [Java])
+      * Indirect Inhibitory Activity (not defined in PathVisio [Java], but in GPML would be a dashed tbar interaction)
       * MIM necessary stimulation
       * MIM binding
       * MIM conversion
