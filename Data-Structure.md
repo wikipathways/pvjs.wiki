@@ -39,6 +39,7 @@ Groups are containers for nodes, edges and anchors. A node is an element that ha
       * Unknown
       * Cell
       * Nucleus
+      * Nucleolus
       * Endoplasmic reticulum
       * Golgi apparatus
       * Mitochondria
@@ -46,6 +47,10 @@ Groups are containers for nodes, edges and anchors. A node is an element that ha
       * Organelle
       * Vesicle
       * Extracellular region
+      * Vacuole
+      * Lysosome
+      * Cytosol region
+      * Membrane region
 * Edges
   * Graphical (called "Graphical lines" in GPML)
       * Line
