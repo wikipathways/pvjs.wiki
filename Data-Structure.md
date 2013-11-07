@@ -15,8 +15,8 @@ Groups are containers for nodes, edges and anchors. A node is an element that ha
     * Group
     * None
   * Semantic
-    * Pathway
-    * Complex
+    * Pathway (note there is also a node named "Pathway")
+    * Complex (note there is also a node named "Complex")
 * Nodes
   * Graphical
       * Label
@@ -31,8 +31,9 @@ Groups are containers for nodes, edges and anchors. A node is an element that ha
       * MIM degradation
   * Semantic
       * Gene product
+      * Complex  (note there is also a group named "Complex")
       * Metabolite
-      * Pathway
+      * Pathway (note there is also a group named "Pathway")
       * Protein
       * RNA
       * Unknown
@@ -50,6 +51,8 @@ Groups are containers for nodes, edges and anchors. A node is an element that ha
       * Line
       * Arrow
   * Semantic (called "Interactions" in GPML)
+      * Unspecified (called "line" in PathVisio [Java])
+      * Indirect Unspecified (called "dashedline" in PathVisio [Java])
       * Activity (called "arrow" in PathVisio [Java])
       * Indirect Activity (called "dashedarrow" in PathVisio [Java])
       * Inhibitory Activity (called "tbar" in PathVisio [Java])
