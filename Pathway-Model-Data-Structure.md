@@ -3,12 +3,13 @@ Every pathway will have a collection of elements that make up its model. This co
 ### Semantic vs. Graphical
 The elements can be described as semantic or graphical. Semantic elements are those elements that will be skinned, ie. will be overlayed with a presentation layer when rendered, regardless of the shape type specified in GPML. Graphical elements will be rendered exactly as specified in GPML and as rendered in PathVisio (Java).
 
-### Groups, Elements, Nodes, Edges and Anchors
-Groups are containers for elements and anchors. Elements are nodes and edges. A node is an element that has a pre-defined set of anchors associated with it, but it cannot be attached to anchors (ie., it cannot be directly associated with any anchor other than the set of pre-defined anchors). Edges are elements with endpoints that can be attached to anchors. Anchors are defined points that can be used to specify the location of an endpoint of an edge.
+### Groups, Nodes, Edges and Anchors
+Groups are containers for nodes, edges and anchors. A node is an element that has a pre-defined set of anchors associated with it, but it cannot be attached to anchors (ie., it cannot be directly associated with any anchor other than the set of pre-defined anchors). Edges are elements with endpoints that can be attached to anchors. Anchors are defined points that can be used to specify the location of an endpoint of an edge.
 
-* Anchors (graphical)
-  * Circle
-  * None
+* Anchors (all graphical)
+  * Graphical
+    * Circle
+    * None
 * Groups
   * Graphical
     * Group
@@ -16,9 +17,19 @@ Groups are containers for elements and anchors. Elements are nodes and edges. A 
   * Semantic
     * Pathway
     * Complex
-* Elements
+* Nodes
+  * Graphical
+      * Label
+      * Arc
+      * Rectangle
+      * Ellipse (Oval in GPML)
+      * Rounded rectangle
+      * Triangle
+      * Pentagon
+      * Hexagon
+      * Brace
+      * MIM degradation
   * Semantic
-    * Nodes
       * Gene product
       * Metabolite
       * Pathway
@@ -34,7 +45,10 @@ Groups are containers for elements and anchors. Elements are nodes and edges. A 
       * Organelle
       * Vesicle
       * Extracellular region
-    * Edges (interactions)
+* Edges
+  * Graphical
+      * Graphical lines
+  * Semantic (all semantic edges called interactions in GPML)
       * Line
       * Arrow
       * Dashed line
@@ -53,17 +67,3 @@ Groups are containers for elements and anchors. Elements are nodes and edges. A 
       * MIM branching right
       * MIM transcription-translation
       * MIM gap
-  * Graphical
-    * Nodes
-      * Label
-      * Arc
-      * Rectangle
-      * Ellipse (Oval in GPML)
-      * Rounded rectangle
-      * Triangle
-      * Pentagon
-      * Hexagon
-      * Brace
-      * MIM degradation
-    * Edges
-      * Graphical lines
