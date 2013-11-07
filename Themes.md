@@ -1,4 +1,4 @@
-Themes give users control over the presentation layer for pathway models. A pathway model is made up of semantic and graphical elements. Each semantic element will be rendered using a skin (a shape and a set of style definitions). To control this rendering, every user will be able to create their own theme, which will be a mapping between semantic element and skin for every semantic element, e.g. the semantic element "geneProduct" could be mapped to the skin "doeLabGeneProductDef."
+Themes give users control over the presentation layer for pathway models. A pathway model is made up of semantic and graphical elements. Each semantic element will be rendered using a skin (a shape and a set of style definitions). To control this rendering, every user will have the option to create their own custom theme, which will be a mapping between semantic element and skin for every semantic element, e.g. the semantic element "geneProduct" could be mapped to the skin "doeLabGeneProductDef."
 
 ### Sample Theme
 
