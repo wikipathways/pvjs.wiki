@@ -64,7 +64,7 @@ Themes give users control over the presentation layer for pathway models. A path
 
 ## Notes for SVG
 
-If a shape scales uniformly in all ways (with the optional exception of stroke-width), it can be represented with an SVG symbol and a "use" element. Otherwise, it must be drawn as a new element. Graphical features that require drawing a shape as a new element include rounded edges and double lines that do not scale uniformly along with the shape.
+If a shape scales uniformly in all ways (with the optional exception of stroke-width), it can be represented with an SVG symbol and a "use" element. Otherwise, it must be drawn as a new element. Any graphical feature in a shape, such as rounded edges and doubled perimeter lines, that does not scale uniformly along with the rest of shape must be drawn as a new element.
 
 ### Shapes that must be rendered as new elements
   * Cell
