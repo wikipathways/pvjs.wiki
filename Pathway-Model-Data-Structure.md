@@ -9,61 +9,61 @@ Groups are containers for elements and anchors. Elements are nodes and edges. A 
 * Anchors (graphical)
   * Circle
   * None
-* groups
-  * graphical
-    * group
-    * none
-  * semantic
-    * pathway
-    * complex
-* elements
-  * semantic
-    * nodes
-      * geneProduct
-      * metabolite
-      * pathway
-      * protein
-      * rNA
-      * unknown
-      * cell
-      * nucleus
-      * endoplasmicReticulum
-      * golgiApparatus
+* Groups
+  * Graphical
+    * Group
+    * None
+  * Semantic
+    * Pathway
+    * Complex
+* Elements
+  * Semantic
+    * Nodes
+      * Gene product
+      * Metabolite
+      * Pathway
+      * Protein
+      * RNA
+      * Unknown
+      * Cell
+      * Nucleus
+      * Endoplasmic reticulum
+      * Golgi apparatus
       * mitochondria
-      * sarcoplasmicReticulum
-      * organelle
-      * vesicle
-      * extracellularRegion
-    * edges (interactions)
-      * line
-      * arrow
-      * dashedLine
-      * dashedArrow
-      * tBar
-      * mIMNecessaryStimulation
-      * mIMBinding
-      * mIMConversion
-      * mIMStimulation
-      * mIMModification
-      * mIMCatalysis
-      * mIMInhibition
-      * mIMCleavage
-      * mIMCovalentBond
-      * mIMBranchingLeft
-      * mIMBranchingRight
-      * mIMTranscriptionTranslation
-      * mIMGap
-  * graphical
-    * nodes
-      * label
-      * arc
-      * rectangle
-      * ellipse (Oval in GPML)
-      * roundedRectangle
-      * triangle
-      * pentagon
-      * hexagon
-      * brace
-      * mIMDegradation
-    * edges (graphicalLines)
-      * graphicalLines
+      * Sarcoplasmic reticulum
+      * Organelle
+      * Vesicle
+      * Extracellular region
+    * Edges (interactions)
+      * Line
+      * Arrow
+      * Dashed line
+      * Dashed arrow
+      * T-bar
+      * MIM necessary stimulation
+      * MIM binding
+      * MIM conversion
+      * MIM stimulation
+      * MIM modification
+      * MIM catalysis
+      * MIM inhibition
+      * MIM cleavage
+      * MIM covalent bond
+      * MIM branching left
+      * MIM branching right
+      * MIM transcription-translation
+      * MIM gap
+  * Graphical
+    * Nodes
+      * Label
+      * Arc
+      * Rectangle
+      * Ellipse (Oval in GPML)
+      * Rounded rectangle
+      * Triangle
+      * Pentagon
+      * Hexagon
+      * Brace
+      * MIM degradation
+    * Edges
+      * Graphical lines
