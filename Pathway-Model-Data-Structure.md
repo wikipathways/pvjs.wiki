@@ -22,7 +22,7 @@ Groups are containers for nodes, edges and anchors. A node is an element that ha
       * Label
       * Arc
       * Rectangle
-      * Ellipse (Oval in GPML)
+      * Ellipse (called "Oval" in GPML)
       * Rounded rectangle
       * Triangle
       * Pentagon
@@ -48,7 +48,7 @@ Groups are containers for nodes, edges and anchors. A node is an element that ha
 * Edges
   * Graphical
       * Graphical lines
-  * Semantic (all semantic edges called interactions in GPML)
+  * Semantic (called "Interactions" in GPML)
       * Line
       * Arrow
       * Dashed line
