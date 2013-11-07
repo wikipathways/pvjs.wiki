@@ -41,7 +41,7 @@ Groups are containers for nodes, edges and anchors. A node is an element that ha
       * Nucleus
       * Endoplasmic reticulum
       * Golgi apparatus
-      * mitochondria
+      * Mitochondria
       * Sarcoplasmic reticulum
       * Organelle
       * Vesicle
@@ -52,11 +52,10 @@ Groups are containers for nodes, edges and anchors. A node is an element that ha
       * Arrow
   * Semantic (called "Interactions" in GPML)
       * Unspecified (called "line" in PathVisio [Java])
-      * Indirect Unspecified (called "dashedline" in PathVisio [Java])
+      * Indirect unspecified (called "dashedline" in PathVisio [Java])
       * Activity (called "arrow" in PathVisio [Java])
-      * Indirect Activity (called "dashedarrow" in PathVisio [Java])
-      * Inhibitory Activity (called "tbar" in PathVisio [Java])
-      * Indirect Inhibitory Activity (not defined in PathVisio [Java], but in GPML would be a dashed tbar interaction)
+      * Indirect activity (called "dashedarrow" in PathVisio [Java])
+      * Inhibitory activity (called "tbar" in PathVisio [Java])
       * MIM necessary stimulation
       * MIM binding
       * MIM conversion
