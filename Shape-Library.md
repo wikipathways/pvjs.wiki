@@ -105,7 +105,7 @@ shapes:{
   },
   'http://doelab.example.edu/mitochondria':{
     uri:'http://doelab.example.edu/mitochondria',
-    name:'doe-lab-mitochondria',
+    name:'Minimalistic Mitochondria',
     semanticElementId:'http://www.wikipathways.org/semantic-elements/mitochondria',
     license:'cc-3',
     mimeType:'image/png',
