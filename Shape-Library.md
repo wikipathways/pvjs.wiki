@@ -1,5 +1,16 @@
 Every semantic element in any given pathway model will be rendered using a pre-defined shape from a library of shapes hosted by WikiPathways, the WikiPathways Shape Library. Pathvisio.js will be compiled with a default shape for every semantic element, but users will be welcome to override the default shape specified for any semantic element. Every user will have the option to specify an alternate shape from the WikiPathways Shape Library to be used instead of the default shape for any given semantic element, e.g. the shape for the  semantic element "geneProduct" could be "wikipathways-default-gene-product-shape," but a member of the Doe Lab could create a new gene product shape "doe-lab-gene-product-shape" and set it to display as their default for any gene product in a pathway. 
 
+## Data Structure for Shapes
+
+The shape library will store shapes in JSON format using the following data structure:
+
+```
+shapes [
+{'id':'2913842asdf'},
+{'name': 'wikipathways-default-gene-product-shape'}
+]
+```
+
 ## Notes for SVG
 
 If a shape scales uniformly in all ways (with the optional exception of stroke-width), it can be represented with an SVG symbol and a "use" element. Otherwise, it must be drawn as a new element. Any graphical feature in a shape, such as rounded edges and doubled perimeter lines, that does not scale uniformly along with the rest of shape must be drawn as a new element.
