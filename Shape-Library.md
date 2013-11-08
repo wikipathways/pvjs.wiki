@@ -13,10 +13,10 @@ shapes:{
     license:'cc-3',
     uris:{ // at least one uri required
       'image/png': {
-        'mimeType':'image/png',
-        'uri':'http://www.example.com/wikipathways-default-gene-product-shape.png',
-        'width':100,
-        'height':50
+        mimeType:'image/png',
+        uri:'http://www.example.com/wikipathways-default-gene-product-shape.png',
+        width:100,
+        height:50
       },
       'image/svg+xml':{
         mimeType:'image/svg+xml',
@@ -76,10 +76,10 @@ shapes:{
     license:'cc-3',
     uris:{
       'image/png': {
-        'mimeType':'image/png',
-        'uri':'http://www.example.com/wikipathways-default-metabolite-shape.png',
-        'width':100,
-        'height':50
+        mimeType:'image/png',
+        uri:'http://www.example.com/wikipathways-default-metabolite-shape.png',
+        width:100,
+        height:50
       },
       'image/svg+xml':{
         mimeType:'image/svg+xml',
