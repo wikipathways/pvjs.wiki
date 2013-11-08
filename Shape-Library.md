@@ -6,8 +6,25 @@ The shape library will store shapes in JSON format using the following data stru
 
 ```
 shapes [
-{'id':'2913842asdf'},
-{'name': 'wikipathways-default-gene-product-shape'}
+  {'id':'2913842asdf'},
+  {'name': 'wikipathways-default-gene-product-shape'},
+  {'uris':{
+    'image/png': {
+      'mimeType': 'image/png',
+      'uri': 'http://www.example.com/wikipathways-default-gene-product-shape.png',
+      'width': 100,
+      'height': 50
+    },
+    'image/svg+xml': {
+      'mimeType': 'image/svg+xml',
+      'uri': 'http://www.example.com/wikipathways-default-gene-product-shape.svg',
+      'width': 100,
+      'height': 50
+    }
+  }},
+  {'':''},
+  {'':''},
+  {'':''},
 ]
 ```
 
