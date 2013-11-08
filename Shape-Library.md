@@ -64,8 +64,8 @@ shapes:{
     name:'wikipathways-default-metabolite-shape',
     semanticElementId:'nkajsdf72',
     license:'cc-3',
-    mimeType:'image/png',
-    uri:'http://www.example.com/wikipathways-default-metabolite-shape.png',
+    mimeType:'image/svg+xml',
+    uri:'http://www.example.com/wikipathways-default-metabolite-shape.svg',
     width:100,
     height:50,
     paths:{
@@ -102,6 +102,16 @@ shapes:{
         }
       }
     }
+  },
+  ndsbf5t34jb:{
+    id:'ndsbf5t34jb',
+    name:'doe-lab-mitochondria',
+    semanticElementId:'vnkqw432',
+    license:'cc-3',
+    mimeType:'image/png',
+    uri:'http://www.example.com/wikipathways-default-metabolite-shape.png',
+    width:200,
+    height:175
   }
 }
 ```
