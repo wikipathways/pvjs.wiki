@@ -5,29 +5,30 @@ Every semantic element in any given pathway model will be rendered using a pre-d
 The shape library will store shapes in JSON format using the following data structure:
 
 ```
-shapes {
+shapes: {
   2913842asdf: {
-    'id':'2913842asdf',
-    'name': 'wikipathways-default-gene-product-shape',
-    'license':'cc-3',
+    id:'2913842asdf',
+    name: 'wikipathways-default-gene-product-shape',
+    license:'cc-3',
     // at least one uri required
-    'uris':{
-      'image/png': {
+    uris:{
+      image/png: {
         'mimeType': 'image/png',
         'uri': 'http://www.example.com/wikipathways-default-gene-product-shape.png',
         'width': 100,
         'height': 50
       },
-      'image/svg+xml': {
-        'mimeType': 'image/svg+xml',
-        'uri': 'http://www.example.com/wikipathways-default-gene-product-shape.svg',
-        'width': 100,
-        'height': 50
+      image/svg+xml: {
+        mimeType: 'image/svg+xml',
+        uri: 'http://www.example.com/wikipathways-default-gene-product-shape.svg',
+        width: 100,
+        height: 50
       }
     },
     // Optional
-    'paths':[
-      0: {
+    paths:{
+      {asldfj234: {
+        id: 'asldfj234',
         zIndex: 0,
         pathSegments: [
           {command: 'M',
@@ -41,25 +42,43 @@ shapes {
           },
           {command: 'Z'}
         ],
-      attributes: {
-        style: {
-          stroke: 'blue',
-          stroke-width: 1,
-          fill: 'red'
-        },
-        vectorEffect: 'non-scaling-stroke' // another option would be 'non-scaling'
-      1: {
+        attributes: {
+          style: {
+            stroke: 'blue',
+            stroke-width: 1,
+            fill: 'red'
+          },
+          vectorEffect: 'non-scaling-stroke' // another option would be 'non-scaling'
+          asldkf: 'asldf'}
+      },
+      {ert223: {
+        id: 'ert223',
         zIndex: 1,
+        offset: {
+          parent: 'asldfj234'
+          dx: 2,
+          dy: 5
+        },
+direction: inside or outside
+          // pixels
+          // for a line, value must be a point along the line.
+          // for any other shape, offset is the distance from any
+          //   point on the parent to the perpendicular point on
+          //   the child.
+          //   A positive value species distance outside the parent,
+          //   and a negative value specifies distance inside.  
+        },
+        attributes: {
+          style: {
+            stroke: 'blue',
+            stroke-width: 1,
+            fill: 'red'
+          },
+          vectorEffect: 'non-scaling-stroke' // another option would be 'non-scaling'
+          asldkf: 'asldf'}
+      }
+    }
 
-      attributes: {
-        {style: {
-          stroke: 'blue',
-          stroke-width: 1,
-          fill: 'red'
-        }},
-        {vectorEffect: 'non-scaling-stroke'} // another option would be 'non-scaling'
-      {'':''},
-    }},
     {'':''},
     {'':''},
 }
