@@ -103,13 +103,13 @@ shapes:{
       }
     }
   },
-  ndsbf5t34jb:{
-    id:'ndsbf5t34jb',
+  vadsr524:{
+    id:'vadsr524',
     name:'doe-lab-mitochondria',
     semanticElementId:'vnkqw432',
     license:'cc-3',
     mimeType:'image/png',
-    uri:'http://www.example.com/wikipathways-default-metabolite-shape.png',
+    uri:'http://doelab.example.com/mitochondria.png',
     width:200,
     height:175
   }
