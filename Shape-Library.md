@@ -5,82 +5,129 @@ Every semantic element in any given pathway model will be rendered using a pre-d
 The shape library will store shapes in JSON format using the following data structure:
 
 ```
-shapes: {
-  2913842asdf: {
+shapes:{
+  2913842asdf:{
     id:'2913842asdf',
-    name: 'wikipathways-default-gene-product-shape',
+    name:'wikipathways-default-gene-product-shape',
     license:'cc-3',
     // at least one uri required
     uris:{
       image/png: {
-        'mimeType': 'image/png',
-        'uri': 'http://www.example.com/wikipathways-default-gene-product-shape.png',
-        'width': 100,
-        'height': 50
+        'mimeType':'image/png',
+        'uri':'http://www.example.com/wikipathways-default-gene-product-shape.png',
+        'width':100,
+        'height':50
       },
-      image/svg+xml: {
-        mimeType: 'image/svg+xml',
-        uri: 'http://www.example.com/wikipathways-default-gene-product-shape.svg',
-        width: 100,
-        height: 50
+      image/svg+xml:{
+        mimeType:'image/svg+xml',
+        uri:'http://www.example.com/wikipathways-default-gene-product-shape.svg',
+        width:100,
+        height:50
       }
     },
     // Optional
     paths:{
-      {asldfj234: {
-        id: 'asldfj234',
-        zIndex: 0,
-        pathSegments: [
-          {command: 'M',
-           parameters: '0,0'
+      asldfj234:{
+        id:'asldfj234',
+        zIndex:0,
+        pathSegments:[
+          {command:'M',
+           parameters:'0,0'
           },
-          {command: 'L',
-           parameters: '20,10'
+          {command:'L',
+           parameters:'20,10'
           },
-          {command: 'L',
-           parameters: '0,20'
+          {command:'L',
+           parameters:'0,20'
           },
-          {command: 'Z'}
+          {command:'Z'}
         ],
-        attributes: {
-          style: {
-            stroke: 'blue',
-            stroke-width: 1,
-            fill: 'red'
+        attributes:{
+          style:{
+            stroke:'black',
+            stroke-width:1,
+            fill:'white'
           },
-          vectorEffect: 'non-scaling-stroke' // another option would be 'non-scaling'
-          asldkf: 'asldf'}
+          vectorEffect:'non-scaling-stroke' // another option would be 'non-scaling'
+        }
       },
-      {ert223: {
-        id: 'ert223',
-        zIndex: 1,
-        offset: {
-          parent: 'asldfj234'
-          dx: 2,
-          dy: 5
+      ert223: {
+        id:'ert223',
+        zIndex:1,
+        offset:{
+          parent:'asldfj234'
+          dx:7,
+          dy:5
+          // Another option that is only for paths that are not straight lines:
+          // inside:2
+          // or
+          // outside:4
         },
-direction: inside or outside
-          // pixels
-          // for a line, value must be a point along the line.
-          // for any other shape, offset is the distance from any
-          //   point on the parent to the perpendicular point on
-          //   the child.
-          //   A positive value species distance outside the parent,
-          //   and a negative value specifies distance inside.  
-        },
-        attributes: {
-          style: {
-            stroke: 'blue',
-            stroke-width: 1,
-            fill: 'red'
+        attributes:{
+          style:{
+            stroke:'black',
+            stroke-width:1,
+            fill:'white'
           },
-          vectorEffect: 'non-scaling-stroke' // another option would be 'non-scaling'
-          asldkf: 'asldf'}
+          vectorEffect:'non-scaling-stroke' // another option would be 'non-scaling'
       }
     }
-
-    {'':''},
-    {'':''},
+  },
+  ndsbf5t34jb:{
+    id:'ndsbf5t34jb',
+    name:'wikipathways-default-metabolite-shape',
+    license:'cc-3',
+    // at least one uri required
+    uris:{
+      image/png: {
+        'mimeType':'image/png',
+        'uri':'http://www.example.com/wikipathways-default-metabolite-shape.png',
+        'width':100,
+        'height':50
+      },
+      image/svg+xml:{
+        mimeType:'image/svg+xml',
+        uri:'http://www.example.com/wikipathways-default-metabolite-shape.svg',
+        width:100,
+        height:50
+      }
+    },
+    // Optional
+    paths:{
+      k3j4h5c:{
+        id:'k3j4h5c',
+        zIndex:0,
+        pathSegments:[
+          {command:'M',
+           parameters:'0,0'
+          },
+          {command:'L',
+           parameters:'20,10'
+          },
+          {command:'L',
+           parameters:'3,18'
+          },
+          {command:'Z'}
+        ],
+        attributes:{
+          style:{
+            stroke:'blue',
+            stroke-width:1,
+            fill:'white'
+          },
+          vectorEffect:'non-scaling-stroke'
+        }
+      },
+      3q4jkv7: {
+        id:'3q4jkv7',
+        zIndex:1,
+        offset:{
+          parent:'k3j4h5c',
+          inside:2
+        }
+      }
+    }
+  }
 }
 ```
 
