@@ -8,6 +8,8 @@ The shape library will store shapes in JSON format using the following data stru
 shapes [
   {'id':'2913842asdf'},
   {'name': 'wikipathways-default-gene-product-shape'},
+  {'license':'cc-3'},
+  // at least one uri required
   {'uris':{
     'image/png': {
       'mimeType': 'image/png',
@@ -22,19 +24,36 @@ shapes [
       'height': 50
     }
   }},
-  {'':''},
+  // Optional
+  {'paths':[
+    {'':''},
+  ]},
   {'':''},
   {'':''},
 ]
 ```
-svg version in JSON
+
 svg path version in JSON
+paths
+  path
+    pathSegments
+      movement type: M
+      points 0,0
+      movement type: L
+      points 5,2
+      movement type: Z
+    attributes
+      style
+        stroke: blue,
+        stroke-width: 1,
+        fill: red
+      vector-effect: 'non-scaling-stroke' // another option would be 'non-scaling'
 nonuniformScalingData
 * offset between path segments
 * path segments that maintain their aspect ratio
 * path segments that maintain a constant stroke width
 
-Pathvisio.js will need the following for the compiled version:
+Pathvisio.js will need the following for the compiled version for SVG:
 for symbols: the svg xml inserted into the symbols
 for new elements: the svg path data and the nonuniformScalingData
 
