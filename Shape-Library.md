@@ -11,20 +11,10 @@ shapes:{
     name:'wikipathways-default-gene-product-shape',
     semanticElementId:'nkajsdf72',
     license:'cc-3',
-    uris:{ // at least one uri required
-      'image/png': {
-        mimeType:'image/png',
-        uri:'http://www.example.com/wikipathways-default-gene-product-shape.png',
-        width:100,
-        height:50
-      },
-      'image/svg+xml':{
-        mimeType:'image/svg+xml',
-        uri:'http://www.example.com/wikipathways-default-gene-product-shape.svg',
-        width:100,
-        height:50
-      }
-    },
+    mimeType:'image/svg+xml',
+    uri:'http://www.example.com/wikipathways-default-gene-product-shape.svg',
+    width:100,
+    height:50,
     paths:{ // Optional
       asldfj234:{
         id:'asldfj234',
@@ -74,20 +64,10 @@ shapes:{
     name:'wikipathways-default-metabolite-shape',
     semanticElementId:'nkajsdf72',
     license:'cc-3',
-    uris:{
-      'image/png': {
-        mimeType:'image/png',
-        uri:'http://www.example.com/wikipathways-default-metabolite-shape.png',
-        width:100,
-        height:50
-      },
-      'image/svg+xml':{
-        mimeType:'image/svg+xml',
-        uri:'http://www.example.com/wikipathways-default-metabolite-shape.svg',
-        width:100,
-        height:50
-      }
-    },
+    mimeType:'image/png',
+    uri:'http://www.example.com/wikipathways-default-metabolite-shape.png',
+    width:100,
+    height:50,
     paths:{
       k3j4h5c:{
         id:'k3j4h5c',
