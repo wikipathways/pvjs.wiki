@@ -1,0 +1,1 @@
+Semantic elements are described at http://vocabularies.wikipathways.org/wp#
