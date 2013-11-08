@@ -8,12 +8,12 @@ The shape library will store shapes in JSON format using the following data stru
 {
   '@context':{
     'shp':'http://www.wikipathways.org/shapes/',
-    'sem':'http://www.wikipathways.org/semantic-elements/gene-product'
+    'sem':'http://www.wikipathways.org/semantic-elements/gene-product/'
   },
   'shp:wikipathways-gene-product-shape':{
     '@id':'shp:wikipathways-gene-product-shape',
     '@type':'sem:gene-product',
-    'name:'WikiPathways Gene Product',
+    'name':'WikiPathways Gene Product',
     'license':'cc-3',
     'mimeType':'image/svg+xml',
     'fileExtension':'svg',
@@ -66,9 +66,9 @@ The shape library will store shapes in JSON format using the following data stru
   'shp:wikipathways-metabolite-shape':{
     '@id':'shp:wikipathways-metabolite-shape',
     '@type':'sem:metabolite',
-    'name:'WikiPathways Metabolite',
-    'license:'cc-3',
-    'mimeType:'image/svg+xml',
+    'name':'WikiPathways Metabolite',
+    'license':'cc-3',
+    'mimeType':'image/svg+xml',
     'fileExtension': 'svg',
     'width':100,
     'height':50,
@@ -98,7 +98,7 @@ The shape library will store shapes in JSON format using the following data stru
         }
       },
       '3q4jkv7':{
-        'id:'3q4jkv7',
+        'id':'3q4jkv7',
         'zIndex':1,
         'offset':{
           'parent':'k3j4h5c',
@@ -110,7 +110,7 @@ The shape library will store shapes in JSON format using the following data stru
   'shp:doe-lab-minimalistic-mitochondria':{
     '@id':'shp:doe-lab-minimalistic-mitochondria',
     '@type':'sem:mitochondria',
-    'name:'Minimalistic Mitochondria',
+    'name':'Minimalistic Mitochondria',
     'license':'cc-3',
     'mimeType':'image/png',
     'fileExtension':'png',
