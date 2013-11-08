@@ -27,6 +27,16 @@ shapes [
   {'':''},
 ]
 ```
+svg version in JSON
+svg path version in JSON
+nonuniformScalingData
+* offset between path segments
+* path segments that maintain their aspect ratio
+* path segments that maintain a constant stroke width
+
+Pathvisio.js will need the following for the compiled version:
+for symbols: the svg xml inserted into the symbols
+for new elements: the svg path data and the nonuniformScalingData
 
 ## Notes for SVG
 
