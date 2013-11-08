@@ -9,6 +9,7 @@ shapes:{
   asdf34623jk:{
     id:'asdf34623jk',
     name:'wikipathways-default-gene-product-shape',
+    semanticElementId:'nkajsdf72',
     license:'cc-3',
     uris:{ // at least one uri required
       'image/png': {
@@ -28,26 +29,26 @@ shapes:{
       asldfj234:{
         id:'asldfj234',
         zIndex:0,
-        pathSegments:[
-          {command:'M',
+        pathSegments:{
+          '0':{command:'M',
             parameters:'0,0'
           },
-          {command:'L',
+          '1':{command:'L',
             parameters:'20,10'
           },
-          {command:'L',
+          '2':{command:'L',
             parameters:'0,20'
           },
-          {command:'Z'}
-          ],
-          attributes:{
-            style:{
-              stroke:'black',
-              strokeWidth:1,
-              fill:'white'
-            },
-            vectorEffect:'non-scaling-stroke' // another option would be 'non-scaling'
-          }
+          '3':{command:'Z'}
+        },
+        attributes:{
+          style:{
+            stroke:'black',
+            strokeWidth:1,
+            fill:'white'
+          },
+          vectorEffect:'non-scaling-stroke' // another option would be 'non-scaling'
+        }
       },
       ert223:{
         id:'ert223',
@@ -66,57 +67,58 @@ shapes:{
           vectorEffect:'non-scaling-stroke' // another option would be 'non-scaling'
         }
       }
+    }
+  },
+  ndsbf5t34jb:{
+    id:'ndsbf5t34jb',
+    name:'wikipathways-default-metabolite-shape',
+    semanticElementId:'nkajsdf72',
+    license:'cc-3',
+    uris:{
+      'image/png': {
+        'mimeType':'image/png',
+        'uri':'http://www.example.com/wikipathways-default-metabolite-shape.png',
+        'width':100,
+        'height':50
+      },
+      'image/svg+xml':{
+        mimeType:'image/svg+xml',
+        uri:'http://www.example.com/wikipathways-default-metabolite-shape.svg',
+        width:100,
+        height:50
+      }
     },
-    ndsbf5t34jb:{
-      id:'ndsbf5t34jb',
-      name:'wikipathways-default-metabolite-shape',
-      license:'cc-3',
-      uris:{
-        'image/png': {
-          'mimeType':'image/png',
-          'uri':'http://www.example.com/wikipathways-default-metabolite-shape.png',
-          'width':100,
-          'height':50
+    paths:{
+      k3j4h5c:{
+        id:'k3j4h5c',
+        zIndex:0,
+        pathSegments:{
+          '0':{command:'M',
+            parameters:'0,0'
+          },
+          '1':{command:'L',
+            parameters:'20,10'
+          },
+          '2':{command:'L',
+            parameters:'3,18'
+          },
+          '3':{command:'Z'}
         },
-        'image/svg+xml':{
-          mimeType:'image/svg+xml',
-          uri:'http://www.example.com/wikipathways-default-metabolite-shape.svg',
-          width:100,
-          height:50
+        attributes:{
+          style:{
+            stroke:'blue',
+            strokeWidth:1,
+            fill:'white'
+          },
+          vectorEffect:'non-scaling-stroke'
         }
       },
-      paths:{
-        k3j4h5c:{
-          id:'k3j4h5c',
-          zIndex:0,
-          pathSegments:[
-            {command:'M',
-              parameters:'0,0'
-            },
-            {command:'L',
-              parameters:'20,10'
-            },
-            {command:'L',
-              parameters:'3,18'
-            },
-            {command:'Z'}
-            ],
-            attributes:{
-              style:{
-                stroke:'blue',
-                strokeWidth:1,
-                fill:'white'
-              },
-              vectorEffect:'non-scaling-stroke'
-            }
-        },
-        '3q4jkv7':{
-          id:'3q4jkv7',
-          zIndex:1,
-          offset:{
-            parent:'k3j4h5c',
-            inside:2
-          }
+      '3q4jkv7':{
+        id:'3q4jkv7',
+        zIndex:1,
+        offset:{
+          parent:'k3j4h5c',
+          inside:2
         }
       }
     }
@@ -124,19 +126,10 @@ shapes:{
 }
 ```
 
-svg path version in JSON
-
-
-nonuniformScalingData
-* offset between path segments
-* path segments that maintain their aspect ratio
-* path segments that maintain a constant stroke width
-
-Pathvisio.js will need the following for the compiled version for SVG:
-for symbols: the svg xml inserted into the symbols
-for new elements: the svg path data and the nonuniformScalingData
-
 ## Notes for SVG
+Pathvisio.js needs the following for the compiled version for SVG:
+* For symbols, need the svg xml to be inserted into the symbol definitions in pathway-template.svg
+* For new elements, need to add a class for each new element, based on the svg JSON
 
 If a shape scales uniformly in all ways (with the optional exception of stroke-width), it can be represented with an SVG symbol and a "use" element. Otherwise, it must be drawn as a new element. Any graphical feature in a shape, such as rounded edges and doubled perimeter lines, that does not scale uniformly along with the rest of shape must be drawn as a new element.
 
