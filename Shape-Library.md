@@ -5,49 +5,69 @@ Every semantic element in any given pathway model will be rendered using a pre-d
 The shape library will store shapes in JSON format using the following data structure:
 
 ```
-shapes [
-  {'id':'2913842asdf'},
-  {'name': 'wikipathways-default-gene-product-shape'},
-  {'license':'cc-3'},
-  // at least one uri required
-  {'uris':{
-    'image/png': {
-      'mimeType': 'image/png',
-      'uri': 'http://www.example.com/wikipathways-default-gene-product-shape.png',
-      'width': 100,
-      'height': 50
+shapes {
+  2913842asdf: {
+    'id':'2913842asdf',
+    'name': 'wikipathways-default-gene-product-shape',
+    'license':'cc-3',
+    // at least one uri required
+    'uris':{
+      'image/png': {
+        'mimeType': 'image/png',
+        'uri': 'http://www.example.com/wikipathways-default-gene-product-shape.png',
+        'width': 100,
+        'height': 50
+      },
+      'image/svg+xml': {
+        'mimeType': 'image/svg+xml',
+        'uri': 'http://www.example.com/wikipathways-default-gene-product-shape.svg',
+        'width': 100,
+        'height': 50
+      }
     },
-    'image/svg+xml': {
-      'mimeType': 'image/svg+xml',
-      'uri': 'http://www.example.com/wikipathways-default-gene-product-shape.svg',
-      'width': 100,
-      'height': 50
-    }
-  }},
-  // Optional
-  {'paths':[
+    // Optional
+    'paths':[
+      0: {
+        zIndex: 0,
+        pathSegments: [
+          {command: 'M',
+           parameters: '0,0'
+          },
+          {command: 'L',
+           parameters: '20,10'
+          },
+          {command: 'L',
+           parameters: '0,20'
+          },
+          {command: 'Z'}
+        ],
+      attributes: {
+        style: {
+          stroke: 'blue',
+          stroke-width: 1,
+          fill: 'red'
+        },
+        vectorEffect: 'non-scaling-stroke' // another option would be 'non-scaling'
+      1: {
+        zIndex: 1,
+
+      attributes: {
+        {style: {
+          stroke: 'blue',
+          stroke-width: 1,
+          fill: 'red'
+        }},
+        {vectorEffect: 'non-scaling-stroke'} // another option would be 'non-scaling'
+      {'':''},
+    }},
     {'':''},
-  ]},
-  {'':''},
-  {'':''},
-]
+    {'':''},
+}
 ```
 
 svg path version in JSON
-paths
-  path
-    pathSegments
-      movement type: M
-      points 0,0
-      movement type: L
-      points 5,2
-      movement type: Z
-    attributes
-      style
-        stroke: blue,
-        stroke-width: 1,
-        fill: red
-      vector-effect: 'non-scaling-stroke' // another option would be 'non-scaling'
+
+
 nonuniformScalingData
 * offset between path segments
 * path segments that maintain their aspect ratio
