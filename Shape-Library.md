@@ -6,13 +6,13 @@ The shape library will store shapes in JSON format using the following data stru
 
 ```
 shapes:{
-  asdf34623jk:{
-    id:'asdf34623jk',
-    name:'wikipathways-default-gene-product-shape',
-    semanticElementId:'nkajsdf72',
+  'http://www.wikipathways.org/shapes/wikipathways-gene-product-shape':{
+    uri:'http://www.wikipathways.org/shapes/wikipathways-gene-product-shape',
+    name:'WikiPathways Gene Product',
+    semanticElementId:'http://www.wikipathways.org/semantic-elements/gene-product',
     license:'cc-3',
     mimeType:'image/svg+xml',
-    uri:'http://www.example.com/wikipathways-default-gene-product-shape.svg',
+    fileExtension:'svg',
     width:100,
     height:50,
     paths:{ // Optional
@@ -59,13 +59,13 @@ shapes:{
       }
     }
   },
-  ndsbf5t34jb:{
-    id:'ndsbf5t34jb',
-    name:'wikipathways-default-metabolite-shape',
-    semanticElementId:'nkajsdf72',
+  'http://www.wikipathways.org/shapes/wikipathways-metabolite-shape':{
+    uri:'http://www.wikipathways.org/shapes/wikipathways-metabolite-shape',
+    name:'WikiPathways Metabolite',
+    semanticElementId:'http://www.wikipathways.org/semantic-elements/metabolite',
     license:'cc-3',
     mimeType:'image/svg+xml',
-    uri:'http://www.example.com/wikipathways-default-metabolite-shape.svg',
+    fileExtension: 'svg',
     width:100,
     height:50,
     paths:{
@@ -103,13 +103,13 @@ shapes:{
       }
     }
   },
-  vadsr524:{
-    id:'vadsr524',
+  'http://doelab.example.edu/mitochondria':{
+    uri:'http://doelab.example.edu/mitochondria',
     name:'doe-lab-mitochondria',
-    semanticElementId:'vnkqw432',
+    semanticElementId:'http://www.wikipathways.org/semantic-elements/mitochondria',
     license:'cc-3',
     mimeType:'image/png',
-    uri:'http://doelab.example.com/mitochondria.png',
+    fileExtension:'png',
     width:200,
     height:175
   }
