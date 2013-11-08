@@ -5,113 +5,117 @@ Every semantic element in any given pathway model will be rendered using a pre-d
 The shape library will store shapes in JSON format using the following data structure:
 
 ```
-shapes:{
-  'http://www.wikipathways.org/shapes/wikipathways-gene-product-shape':{
-    uri:'http://www.wikipathways.org/shapes/wikipathways-gene-product-shape',
-    name:'WikiPathways Gene Product',
-    semanticElementId:'http://www.wikipathways.org/semantic-elements/gene-product',
-    license:'cc-3',
-    mimeType:'image/svg+xml',
-    fileExtension:'svg',
-    width:100,
-    height:50,
-    paths:{ // Optional
-      asldfj234:{
-        id:'asldfj234',
-        zIndex:0,
-        pathSegments:{
-          '0':{command:'M',
-            parameters:'0,0'
+{
+  '@context':{
+    'shp':'http://www.wikipathways.org/shapes/',
+    'sem':'http://www.wikipathways.org/semantic-elements/gene-product'
+  },
+  'shp:wikipathways-gene-product-shape':{
+    '@id':'shp:wikipathways-gene-product-shape',
+    '@type':'sem:gene-product',
+    'name:'WikiPathways Gene Product',
+    'license':'cc-3',
+    'mimeType':'image/svg+xml',
+    'fileExtension':'svg',
+    'width':100,
+    'height':50,
+    'paths':{ // Optional
+      'asldfj234':{
+        'id':'asldfj234',
+        'zIndex':0,
+        'pathSegments':{
+          '0':{'command':'M',
+            'parameters':'0,0'
           },
-          '1':{command:'L',
-            parameters:'20,10'
+          '1':{'command':'L',
+            'parameters':'20,10'
           },
-          '2':{command:'L',
-            parameters:'0,20'
+          '2':{'command':'L',
+            'parameters':'0,20'
           },
-          '3':{command:'Z'}
+          '3':{'command':'Z'}
         },
-        attributes:{
-          style:{
-            stroke:'black',
-            strokeWidth:1,
-            fill:'white'
+        'attributes':{
+          'style':{
+            'stroke':'black',
+            'strokeWidth':1,
+            'fill':'white'
           },
-          vectorEffect:'non-scaling-stroke' // another option would be 'non-scaling'
+          'vectorEffect':'non-scaling-stroke' // another option would be 'non-scaling'
         }
       },
-      ert223:{
-        id:'ert223',
-        zIndex:1,
-        offset:{
-          parent:'asldfj234',
-          dx:7,
-          dy:5 // Another option that is only for paths that are not straight lines would be inside or outside
+      'ert223':{
+        'id':'ert223',
+        'zIndex':1,
+        'offset':{
+          'parent':'asldfj234',
+          'dx':7,
+          'dy':5 // Another option that is only for paths that are not straight lines would be inside or outside
         },
-        attributes:{
-          style:{
-            stroke:'black',
-            strokeWidth:1,
-            fill:'white'
+        'attributes':{
+          'style':{
+            'stroke':'black',
+            'strokeWidth':1,
+            'fill':'white'
           },
-          vectorEffect:'non-scaling-stroke' // another option would be 'non-scaling'
+          'vectorEffect':'non-scaling-stroke' // another option would be 'non-scaling'
         }
       }
     }
   },
-  'http://www.wikipathways.org/shapes/wikipathways-metabolite-shape':{
-    uri:'http://www.wikipathways.org/shapes/wikipathways-metabolite-shape',
-    name:'WikiPathways Metabolite',
-    semanticElementId:'http://www.wikipathways.org/semantic-elements/metabolite',
-    license:'cc-3',
-    mimeType:'image/svg+xml',
-    fileExtension: 'svg',
-    width:100,
-    height:50,
-    paths:{
-      k3j4h5c:{
-        id:'k3j4h5c',
-        zIndex:0,
-        pathSegments:{
-          '0':{command:'M',
-            parameters:'0,0'
+  'shp:wikipathways-metabolite-shape':{
+    '@id':'shp:wikipathways-metabolite-shape',
+    '@type':'sem:metabolite',
+    'name:'WikiPathways Metabolite',
+    'license:'cc-3',
+    'mimeType:'image/svg+xml',
+    'fileExtension': 'svg',
+    'width':100,
+    'height':50,
+    'paths':{
+      'k3j4h5c':{
+        'id':'k3j4h5c',
+        'zIndex':0,
+        'pathSegments':{
+          '0':{'command':'M',
+            'parameters':'0,0'
           },
-          '1':{command:'L',
-            parameters:'20,10'
+          '1':{'command':'L',
+            'parameters':'20,10'
           },
-          '2':{command:'L',
-            parameters:'3,18'
+          '2':{'command':'L',
+            'parameters':'3,18'
           },
-          '3':{command:'Z'}
+          '3':{'command':'Z'}
         },
-        attributes:{
-          style:{
-            stroke:'blue',
-            strokeWidth:1,
-            fill:'white'
+        'attributes':{
+          'style':{
+            'stroke':'blue',
+            'strokeWidth':1,
+            'fill':'white'
           },
-          vectorEffect:'non-scaling-stroke'
+          'vectorEffect':'non-scaling-stroke'
         }
       },
       '3q4jkv7':{
-        id:'3q4jkv7',
-        zIndex:1,
-        offset:{
-          parent:'k3j4h5c',
-          inside:2
+        'id:'3q4jkv7',
+        'zIndex':1,
+        'offset':{
+          'parent':'k3j4h5c',
+          'inside':2
         }
       }
     }
   },
-  'http://doelab.example.edu/mitochondria':{
-    uri:'http://doelab.example.edu/mitochondria',
-    name:'Minimalistic Mitochondria',
-    semanticElementId:'http://www.wikipathways.org/semantic-elements/mitochondria',
-    license:'cc-3',
-    mimeType:'image/png',
-    fileExtension:'png',
-    width:200,
-    height:175
+  'shp:doe-lab-minimalistic-mitochondria':{
+    '@id':'shp:doe-lab-minimalistic-mitochondria',
+    '@type':'sem:mitochondria',
+    'name:'Minimalistic Mitochondria',
+    'license':'cc-3',
+    'mimeType':'image/png',
+    'fileExtension':'png',
+    'width':200,
+    'height':175
   }
 }
 ```
