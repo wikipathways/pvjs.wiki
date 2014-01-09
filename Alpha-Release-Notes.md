@@ -8,6 +8,7 @@
 * Annotations for interactions with xrefs
 * New pan/zoom controls
 * Typeahead search field
+* "Pixel perfect" arrowhead-to-datanode joins for better visuals
 * ...
 
 ### Style Changes
