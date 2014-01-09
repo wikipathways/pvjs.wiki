@@ -5,8 +5,13 @@
 * Conversion of GPML to a robust JSON model
 * Architected to support editing (i.e., to replace the Applet editor)
 * New annotations panel design
+* Annotations for interactions with xrefs
 * New pan/zoom controls
 * Typeahead search field
+* ...
+
+### Style Changes
+* Citations in light-gray font per pathway element; Removed display of citations on infobox 
 * ...
 
 ### Known Issues
