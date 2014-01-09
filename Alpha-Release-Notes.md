@@ -14,3 +14,7 @@
 * Curve and Elbow paths don't precisely match Java renderings [need help]
 * Pathway Widget instances do not support datanode highlighting [yet]
 * ...
+
+### Demo Pages
+These are fake pathways on test3.wikipathways.org to highlight complete sets of rendered pathway elements.
+* ...
