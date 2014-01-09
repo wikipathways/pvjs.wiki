@@ -12,6 +12,7 @@
 
 ### Style Changes
 * Citations in light-gray font per pathway element; Removed display of citations on infobox 
+* Double-lined interactions are not rendered; Plan is to remove them from editor as well
 * ...
 
 ### Known Issues
