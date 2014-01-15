@@ -20,6 +20,7 @@
 * Performance bottlenecks: converting to JSON, and rendering curve and elbow paths in SVG [will generate and cache server-side]
 * Curve and Elbow paths don't precisely match Java renderings [will fix]
 * Pathway Widget instances do not support datanode highlighting [yet]
+* Lack of support for IE9 (GPML->JSON conversion) 
 * ...
 
 ### Demo Pages
