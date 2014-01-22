@@ -6,23 +6,20 @@
 * Architected to support editing (i.e., to replace the Applet editor)
 * New annotations panel design
 * Interactions with xrefs are now also clickable and will display in annotations panel
-* New pan/zoom controls
+* Pan/zoom mouse controls and fit-to-screen button
 * Typeahead search field
 * "Pixel perfect" interaction arrowheads for better visuals
-* ...
+* Improved rendering of groups
 
 ### Style Changes
 * Citations in light-gray font per pathway element; Removed display of citations on "infobox" 
 * Double-lined interactions are not rendered; Plan is to remove them from editor as well
-* ...
 
 ### Known Issues
-* Performance bottlenecks: converting to JSON, and rendering curve and elbow paths in SVG [will generate and cache server-side]
-* Curve and Elbow paths don't precisely match Java renderings [will fix]
-* Pathway Widget instances do not support datanode highlighting [yet]
+* SVG is not centered and doesn't fill available space [will fix]
+* Zoom functions are off-centered [will fix]
+* PNGs are not loading (for old GPML) [will fix]
+* Pathway Widget instances do not support datanode highlighting [yet]; also odd sizing issue
 * Lack of support for IE9 (GPML->JSON conversion) 
-* ...
+* Performance: still optimizing GPML and PNG handling
 
-### Demo Pages
-These are fake pathways on test3.wikipathways.org to highlight complete sets of rendered pathway elements.
-* ...
