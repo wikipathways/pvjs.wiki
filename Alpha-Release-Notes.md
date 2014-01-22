@@ -1,4 +1,4 @@
-**This is the first alpha release of the new pathvisiojs viewer. The notes below are for alpha testers. Please report issues [here](https://github.com/wikipathways/pathvisiojs/issues)**
+**This is the first alpha release of the new pathvisiojs viewer. The notes below are for alpha testers. Please report issues [here](https://github.com/wikipathways/pathvisiojs/issues). And review testing protocol and notes [here](https://docs.google.com/document/d/1HCZQPERkdMuJt9kwO7Z85GGvBJRsCsmKcbphzjFLAW4/edit?usp=sharing).**
 
 ### Features
 * Rendered as SVG across all modern browsers (PNG for IE8 and older browsers)
