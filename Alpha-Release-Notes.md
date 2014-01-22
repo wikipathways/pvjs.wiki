@@ -17,7 +17,7 @@
 
 ### Known Issues
 * SVG is not centered and doesn't fill available space [will fix]
-* Zoom functions are off-centered and auto fit-to-screen is broken [will fix]
+* Zoom functions are off-centered [will fix]
 * PNGs are not loading (for old GPML) [will fix]
 * Pathway Widget instances do not support datanode highlighting [yet]; also odd sizing issue
 * Lack of support for IE9 (GPML->JSON conversion) 
