@@ -8,7 +8,7 @@
 * Interactions with xrefs are now also clickable and will display in annotations panel
 * Pan/zoom mouse controls and fit-to-screen button
 * Typeahead search field
-* "Pixel perfect" interaction arrowheads for better visuals
+* Redesigned and fine-tuned interaction arrowheads for better visuals
 * Improved rendering of groups
 
 ### Style Changes
@@ -18,9 +18,9 @@
 ### Known Issues
 * SVG is not centered and doesn't fill available space [will fix]
 * Zoom functions are off-centered [fixed; see next version]
-* PNGs are not loading (for old GPML) [will fix]
+* PNGs are not loading (for old GPML) [fixed; see next version]
 * Pathway Widget instances do not support datanode highlighting [yet]; also odd sizing issue
-* Lack of support for IE9 (GPML->JSON conversion) [will show png]
+* Lack of support for IE9 (GPML->JSON conversion); Viewer will default to static PNG 
 * Grouped edges might be getting lost [will fix]
 * Performance: still optimizing GPML and PNG handling, plus a test3-specific bug related to loading the CC logo that actual takes most of the observed loading time.
 
