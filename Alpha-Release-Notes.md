@@ -23,4 +23,5 @@
 * Lack of support for IE9 (GPML->JSON conversion); Viewer will default to static PNG 
 * Grouped edges might be getting lost [will fix]
 * Performance: still optimizing GPML and PNG handling, plus a test3-specific bug related to loading the CC logo that actual takes most of the observed loading time.
+* Text overflow is not truncated.
 
