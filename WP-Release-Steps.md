@@ -7,6 +7,7 @@
  * pathvisio.min.js
  * load-image.min.js
  * svg-pan-zoom.js
+ * load-image.min.js
  * unchanged libs:
   * <s>uuid.js</s>
   * <s>strcase.min.js</s>
@@ -43,6 +44,5 @@
 
 ### Files to check
 * wpi/lib/js/pathvisio.min.js
- * check uris for "external-data" and fix
- * check for "pathvisiojs.svg" and fix to "pathvisiojs.html"
+ * check uris for "external-data" and fix (should be none, now)
  * check for "/src/img/" and fix "/wpi/extensions/PathwayViewer/img/"
