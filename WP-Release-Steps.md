@@ -8,17 +8,16 @@
  * load-image.min.js
  * svg-pan-zoom.js
  * load-image.min.js
- * unchanged libs:
-  * <s>uuid.js</s>
-  * <s>strcase.min.js</s>
-  * <s>jsonld.js</s>
-  * <s>async.js</s>
-  * <s>d3.min.js</s>
-  * <s>jquery.min.js</s>
-  * <s>jquery-ui.min.js</s>
-  * <s>typeahead.min.js</s>
-  * <s>modernizr.js</s>
-  * <s>rgb-color.min.js</s>
+ * uuid.js
+ * strcase.min.js
+ * jsonld.js
+ * async.js
+ * d3.min.js
+ * jquery.min.js
+ * jquery-ui.min.js
+ * typeahead.min.js
+ * modernizr.js
+ * rgb-color.min.js
 * wpi/extensions/PathwayViewer/img/
  * loading.gif
  * fitscreen_icon.png
