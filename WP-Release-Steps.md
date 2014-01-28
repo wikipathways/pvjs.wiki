@@ -6,8 +6,9 @@
 * wpi/lib/js/
  * async.js
  * d3.min.js
+ * es5-shim.js
  * jquery.min.js
- * jquery-ui.min.js 
+ * jquery-ui.min.js *needed?
  * jsonld.js
  * load-image.min.js
  * modernizr.js
