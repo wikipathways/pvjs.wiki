@@ -8,16 +8,18 @@
  * d3.min.js
  * es5-shim.js
  * jquery.min.js
- * jquery-ui.min.js *needed?
+ * <s>jquery-ui.min.js</s> *needed??
  * jsonld.js
  * load-image.min.js
  * modernizr.js
  * pathvisio.min.js
+ * Promise.js (in jsonld)
  * rgb-color.min.js
  * strcase.min.js
  * svg-pan-zoom.js
  * typeahead.min.js
  * uuid.js
+ * xccessors-standard.js (in es5-shim)
 * wpi/extensions/PathwayViewer/img/
  * loading.gif
  * fitscreen_icon.png
@@ -37,9 +39,10 @@
  * css list
  * js list
 * wpi/extensions/PathwayViewer/pathwayviewer.js
- * check for typeof img.get(0) != 'undefined'
- * check margin: 0 0 0 0 
- * check padding: 3 6 30 3
+ * the entire file has been rewritten; late changes include:
+  * check for typeof img.get(0) != 'undefined'
+  * check margin: 0 0 0 0 
+  * check padding: 3 6 30 3
 
 ### Files to check
 * wpi/lib/js/pathvisio.min.js
