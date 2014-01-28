@@ -6,11 +6,11 @@
 * wpi/lib/js/
  * pathvisio.min.js
  * load-image.min.js
+ * svg-pan-zoom.js
  * unchanged libs:
   * <s>uuid.js</s>
   * <s>strcase.min.js</s>
   * <s>jsonld.js</s>
-  * <s>svg-pan-zoom.js</s>
   * <s>async.js</s>
   * <s>d3.min.js</s>
   * <s>jquery.min.js</s>
