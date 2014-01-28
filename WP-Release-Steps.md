@@ -43,6 +43,8 @@
   * check for typeof img.get(0) != 'undefined'
   * check margin: 0 0 0 0 
   * check padding: 3 6 30 3
+* Template:PathwayPage:Top - to accommodate new viewer
+ * copy/paste from test3 or test2 over to main www site
 
 ### Files to check
 * wpi/lib/js/pathvisio.min.js
