@@ -1,5 +1,8 @@
 ### Files to update by FTP
-* wpi/lib/css/pathvisiojs.css (contains all css for pvjs)
+* wpi/lib/css/
+ * pathvisiojs.css 
+ * annotation.css
+ * pathway-diagram.css
 * wpi/lib/js/
  * pathvisio.min.js
  * load-image.min.js
@@ -37,3 +40,9 @@
  * check for typeof img.get(0) != 'undefined'
  * check margin: 0 0 0 0 
  * check padding: 3 6 30 3
+
+### Files to check
+* wpi/lib/js/pathvisio.min.js
+ * check uris for "external-data" and fix
+ * check for "pathvisiojs.svg" and fix to "pathvisiojs.html"
+ * check for "/src/img/" and fix "/wpi/extensions/PathwayViewer/img/"
