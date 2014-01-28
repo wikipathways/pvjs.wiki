@@ -1,23 +1,22 @@
 ### Files to update by FTP
 * wpi/lib/css/
- * pathvisiojs.css 
  * annotation.css
+ * pathvisiojs.css 
  * pathway-diagram.css
 * wpi/lib/js/
- * pathvisio.min.js
- * load-image.min.js
- * svg-pan-zoom.js
- * load-image.min.js
- * uuid.js
- * strcase.min.js
- * jsonld.js
  * async.js
  * d3.min.js
  * jquery.min.js
- * jquery-ui.min.js
- * typeahead.min.js
+ * jquery-ui.min.js 
+ * jsonld.js
+ * load-image.min.js
  * modernizr.js
+ * pathvisio.min.js
  * rgb-color.min.js
+ * strcase.min.js
+ * svg-pan-zoom.js
+ * typeahead.min.js
+ * uuid.js
 * wpi/extensions/PathwayViewer/img/
  * loading.gif
  * fitscreen_icon.png
