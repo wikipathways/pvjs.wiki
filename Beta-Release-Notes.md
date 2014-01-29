@@ -14,7 +14,7 @@
 ### Style Changes
 * Citations in light-gray font per pathway element; Removed display of citations on "infobox" 
 * Double-lined interactions are not rendered; Plan is to remove them from editor as well
-* Text overflow is not truncated; Same as PNG
+* Text overflow is not truncated; Same as existing PNG
 
 ### Known Issues
 * <s>SVG is not centered and doesn't fill available space</s> [fixed]
@@ -24,11 +24,12 @@
 * <s>Performance: still optimizing GPML and PNG handling, plus a test3-specific bug related to loading the CC logo that actual takes most of the observed loading time</s> [fixed]
 * <s>Empty citations crash viewer</s> [fixed]
 * <s>Data nodes without references are not clickable</s> [fixed]
-* Interactions are rendered on top of data nodes [will fix before release]
+* <s>Interactions are rendered on top of data nodes</s> [fixed]
 * Backup PNG is not loading for old GPMLs [will fix before release]
-* Some label borders are not rendering [will try to fix before release]
+* Pan/Zoom is broken in all IE versions [will address before release]
 * Empty pathways (e.g., newly created, before adding elements) do not render [will fix before release]
 * Pathway Widget instances do not support data node highlighting [will fix before release]
+* Some label borders are not rendering [will try to fix before release]
 * Node border and line stroke color issues in IE [might not be fixed in this release]
 * Lack of support for IE9 (GPML->JSON conversion) [viewer will default to static PNG]
 
