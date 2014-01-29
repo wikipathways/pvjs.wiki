@@ -25,6 +25,7 @@
 * <s>Empty citations crash viewer</s> [fixed]
 * <s>Data nodes without references are not clickable</s> [fixed]
 * Interactions are rendered on top of data nodes [will fix before release]
+* Backup PNG is not loading for old GPMLs [will fix before release]
 * Some label borders are not rendering [will try to fix before release]
 * Empty pathways (e.g., newly created, before adding elements) do not render [will fix before release]
 * Pathway Widget instances do not support data node highlighting [will fix before release]
