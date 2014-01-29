@@ -50,3 +50,5 @@
 * wpi/lib/js/pathvisio.min.js
  * check uris for "external-data" and fix (should be none, now)
  * check for "/src/img/" and fix "/wpi/extensions/PathwayViewer/img/"
+* PathwayWidget help page
+ * check that the src uris go to the correct test or main site
