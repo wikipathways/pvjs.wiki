@@ -7,7 +7,7 @@
  * async.js
  * d3.min.js
  * es5-shim.js
- * jquery.min.js
+ * <s>jquery.min.js</s> *careful, this can conflict with WP js functions
  * <s>jquery-ui.min.js</s> *needed??
  * jsonld.js
  * load-image.min.js
