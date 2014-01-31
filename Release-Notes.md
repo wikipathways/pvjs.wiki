@@ -28,7 +28,7 @@
 * <s>Backup PNG is not loading for old GPMLs</s> [fixed]
 * Pathway Widget instances do not support data node highlighting (broken in current version as well)
 * Some label borders are not rendering 
-* Pan/Zoom is broken in all IE versions; showing static PNG instead
-* Node border and line stroke color issues in IE; showing static PNG instead
+* Pan/Zoom is broken and thus disabled in all IE versions; still displaying clickable SVG for IE10+
+* Node border and line stroke color issues in IE
 * Lack of support for IE9 (GPML->JSON conversion); showing static PNG instead
 
