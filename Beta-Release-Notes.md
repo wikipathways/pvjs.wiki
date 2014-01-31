@@ -25,11 +25,10 @@
 * <s>Empty citations crash viewer</s> [fixed]
 * <s>Data nodes without references are not clickable</s> [fixed]
 * <s>Interactions are rendered on top of data nodes</s> [fixed]
-* Backup PNG is not loading for old GPMLs [will fix before release]
-* Pan/Zoom is broken in all IE versions [will address before release]
-* Empty pathways (e.g., newly created, before adding elements) do not render [will fix before release]
-* Pathway Widget instances do not support data node highlighting [will fix before release]
-* Some label borders are not rendering [will try to fix before release]
-* Node border and line stroke color issues in IE [might not be fixed in this release]
-* Lack of support for IE9 (GPML->JSON conversion) [viewer will default to static PNG]
+* <s>Backup PNG is not loading for old GPMLs</s> [fixed]
+* Pathway Widget instances do not support data node highlighting (broken in current version as well)
+* Some label borders are not rendering 
+* Pan/Zoom is broken in all IE versions; showing static PNG instead
+* Node border and line stroke color issues in IE; showing static PNG instead
+* Lack of support for IE9 (GPML->JSON conversion); showing static PNG instead
 
