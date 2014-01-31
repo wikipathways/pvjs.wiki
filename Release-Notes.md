@@ -1,9 +1,9 @@
-**This is the first beta release of the new pathvisiojs viewer. The notes below are for beta testers. Please report issues [here](https://github.com/wikipathways/pathvisiojs/issues). And review testing protocol and notes [here](https://docs.google.com/document/d/1HCZQPERkdMuJt9kwO7Z85GGvBJRsCsmKcbphzjFLAW4/edit?usp=sharing).**
+**This is the first release of the new pathvisiojs viewer.**
 
 ### Features
 * Rendered as SVG across all modern browsers (PNG for IE8 and older browsers)
 * Conversion of GPML to a robust JSON model
-* Architected to support editing (i.e., to replace the Applet editor)
+* Architected to support editing (i.e., to replace the Java Applet editor)
 * New annotations panel design
 * Interactions with xrefs are now also clickable and will display in annotations panel
 * Pan/zoom mouse controls and fit-to-screen button
