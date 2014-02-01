@@ -3,7 +3,7 @@
  * annotation.css
  * pathvisiojs.css 
  * pathway-diagram.css
-* wpi/lib/js/
+* wpi/lib/js/  (see [readme](https://github.com/wikipathways/pathvisiojs/blob/master/lib/readme.md) for updated list)
  * async.js
  * d3.min.js
  * es5-shim.js
