@@ -1,0 +1,8 @@
+## Checklist for release for closed beta testing
+Once these issues are addressed, we can open up the testing and feedback to the wp-dev team and perhaps selected power users.
+- [ ] [#316](../issues/316)
+- [ ] [#312](../issues/312)
+- [ ] [#311](../issues/311)
+
+## Checklist for release for public beta
+Once these issues are addressed, we can release in a WP milestone and get it into users hands.
