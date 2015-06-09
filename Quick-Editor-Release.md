@@ -6,7 +6,6 @@ Once these issues are addressed, we can open up the testing and feedback to the 
 - [ ] [#310](../issues/310)
 - [ ] [#318](../issues/318)
 - [ ] [#319](../issues/319)
-- [ ] [#320](../issues/320)
 
 ## Checklist for release for public beta
 Once these issues are addressed, we can release in a WP milestone and get it into users hands.
