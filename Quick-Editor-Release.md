@@ -1,7 +1,7 @@
 ## Checklist for release for closed beta testing
 Once these issues are addressed, we can open up the testing and feedback to the wp-dev team and perhaps selected power users.
 - [x] [#316](../issues/316)
-- [ ] [#312](../issues/312)
+- [ ] [#312](../issues/312) Can we close?
 - [ ] [#311](../issues/311)
 - [ ] [#310](../issues/310)
 - [ ] [#318](../issues/318)
@@ -10,4 +10,4 @@ Once these issues are addressed, we can open up the testing and feedback to the 
 ## Checklist for release for public beta
 Once these issues are addressed, we can release in a WP milestone and get it into users hands.
 - [x] [#314](../issues/314)
-- [ ] [#313](../issues/313) Editor state no longer in URL.
+- [ ] [#313](../issues/313) Editor state no longer in URL. Can we close?
