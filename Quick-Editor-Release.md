@@ -1,6 +1,6 @@
 ## Checklist for release for closed beta testing
 Once these issues are addressed, we can open up the testing and feedback to the wp-dev team and perhaps selected power users.
-- [ ] [#316](../issues/316)
+- [x] [#316](../issues/316)
 - [ ] [#312](../issues/312)
 - [ ] [#311](../issues/311)
 - [ ] [#310](../issues/310)
