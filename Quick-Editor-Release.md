@@ -2,7 +2,7 @@
 Once these issues are addressed, we can open up the testing and feedback to the wp-dev team and perhaps selected power users.
 - [x] [#316](../issues/316)
 - [ ] [#311](../issues/311)
-- [ ] [#310](../issues/310)
+- [x] [#310](../issues/310)
 - [ ] [#318](../issues/318)
 - [ ] [#319](../issues/319)
 - [ ] [#322](../issues/322)
