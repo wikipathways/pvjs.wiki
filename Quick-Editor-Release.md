@@ -4,7 +4,7 @@ Once these issues are addressed, we can open up the testing and feedback to the 
 - [x] [#311](../issues/311)
 - [x] [#310](../issues/310)
 - [ ] [#318](../issues/318) Regression error - should be tractable
-- [ ] [#319](../issues/319)
+- [ ] [#319](../issues/319) Solvable using same method we used for filtering for annotations - tractable
 - [ ] [#322](../issues/322)
 
 ## Checklist for release for public beta
