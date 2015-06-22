@@ -3,7 +3,7 @@ Once these issues are addressed, we can open up the testing and feedback to the 
 - [x] [#316](../issues/316)
 - [x] [#311](../issues/311)
 - [x] [#310](../issues/310)
-- [ ] [#318](../issues/318)
+- [ ] [#318](../issues/318) Regression error - should be tractable
 - [ ] [#319](../issues/319)
 - [ ] [#322](../issues/322)
 
