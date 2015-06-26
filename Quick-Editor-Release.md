@@ -6,7 +6,7 @@ Once these issues are addressed, we can open up the testing and feedback to the 
 - [x] [#318](../issues/318)
 - [ ] [#319](../issues/319) Solvable using same method we used for filtering for annotations - tractable
 - [ ] [#322](../issues/322) This should be easy, but it's a little confusing why it's not working. Not sure about time.
-- [ ] [#330](../issues/330) In progress... works in isolation; now integrating.
+- [x] [#330](../issues/330)
 
 ## Checklist for release for public beta
 Once these issues are addressed, we can release in a WP milestone and get it into users hands.
